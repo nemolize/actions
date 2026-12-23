@@ -1,12 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["local>nemolize/renovate-config"],
-  "packageRules": [
-    {
-      "description": "Digest pinning cannot produce a digest for tool versions passed through `with:`, and Renovate then drops their update PRs without an error",
-      "matchManagers": ["github-actions"],
-      "matchDepTypes": ["uses-with"],
-      "pinDigests": false
-    }
-  ]
+  "extends": ["local>nemolize/renovate-config"]
 }
